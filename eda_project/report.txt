@@ -1,0 +1,18 @@
+Exploratory Data Analysis (EDA) Project
+
+Objective:
+Analyze dataset to find patterns and relationships.
+
+Steps:
+1. Data loading
+2. Statistical summary
+3. Correlation analysis
+4. Visualization
+
+Insights:
+- Study hours positively correlate with marks
+- Sleep has moderate impact
+- Age has low correlation
+
+Conclusion:
+EDA helps understand data before modeling.
